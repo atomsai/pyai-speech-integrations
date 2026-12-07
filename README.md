@@ -51,7 +51,7 @@ Get a key at [PyAI Console](https://console.pyai.com), select a voice, and follo
 the example for your framework. Keep API keys on the server. For complete
 managed speech-to-speech conversations, see [PyAI Omni](https://docs.pyai.com/guides/omni-overview).
 
-Maintained by PyAI, a product of SaaS Labs US, Inc. Contact: gaurav@pyai.com.
+Maintained by PyAI, operated by AtomsAI, Inc. Contact: gaurav@pyai.com.
 These are PyAI-maintained integrations; no upstream endorsement or native
 Vercel AI Gateway/Hugging Face provider approval is implied.
 

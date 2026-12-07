@@ -91,7 +91,7 @@ remain open.
 
 ## Maintainer and compatibility
 
-Maintained by PyAI, operated by SaaS Labs US, Inc. Source and issues:
+Maintained by PyAI, operated by AtomsAI, Inc. Source and issues:
 https://github.com/atomsai/pyai-speech-integrations
 
 A representative two-turn media → STT → LLM → TTS flow passed with
