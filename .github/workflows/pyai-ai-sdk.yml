@@ -1,0 +1,26 @@
+name: PyAI AI SDK provider
+on:
+  push:
+    paths: ['pyai-ai-sdk/**', '.github/workflows/pyai-ai-sdk.yml']
+  pull_request:
+    paths: ['pyai-ai-sdk/**', '.github/workflows/pyai-ai-sdk.yml']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: pyai-ai-sdk/package-lock.json
+      - run: npm ci --ignore-scripts
+        working-directory: pyai-ai-sdk
+      - run: npm run typecheck
+        working-directory: pyai-ai-sdk
+      - run: npm test
+        working-directory: pyai-ai-sdk
+      - run: npm pack --dry-run
+        working-directory: pyai-ai-sdk

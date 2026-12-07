@@ -1,0 +1,72 @@
+{
+  "name": "@pyai/ai-sdk",
+  "version": "0.1.0",
+  "description": "Official PyAI (pyai.com) speech-to-text (Hear) and text-to-speech (Speak) community provider for the Vercel AI SDK.",
+  "license": "Apache-2.0",
+  "author": "PyAI <gaurav@pyai.com>",
+  "homepage": "https://docs.pyai.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/atomsai/pyai-speech-integrations.git",
+    "directory": "pyai-ai-sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/atomsai/pyai-speech-integrations/issues"
+  },
+  "keywords": [
+    "ai-sdk",
+    "vercel-ai-sdk",
+    "ai",
+    "pyai",
+    "voice-ai",
+    "text-to-speech",
+    "speech-to-text",
+    "tts",
+    "stt",
+    "speech",
+    "transcription",
+    "audio"
+  ],
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "build": "npm run clean && tsc -p tsconfig.json && tsc -p tsconfig.cjs.json && node scripts/write-package-markers.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "@ai-sdk/provider": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "ai": "^7.1.1",
+    "typescript": "^5.8.3"
+  }
+}

@@ -7,7 +7,8 @@ and voice agents you already build. Keep your LLM, tools, transport and turn pol
 |---|---|---|
 | LiveKit Agents, Python | [LiveKit plugin](livekit-plugins-pyai/) | `pip install livekit-plugins-pyai==0.1.3` |
 | Pipecat, Python | [Pipecat services](pipecat-pyai/) | `pip install pipecat-pyai==0.1.5` |
-| AI SDK 7, Node.js | [Speech and transcription example](ai-sdk/) | Direct PyAI API integration; offline contracts and live Speak → Hear round trip passed |
+| AI SDK 7, Node.js (provider package) | [`@pyai/ai-sdk` community provider](pyai-ai-sdk/) | Native `SpeechModelV4` & `TranscriptionModelV4` provider source (pending npm publication) |
+| AI SDK 7, Node.js (example app) | [Speech and transcription example](ai-sdk/) | Direct PyAI API integration; offline contracts and live Speak → Hear round trip passed |
 
 ## Try it live, then build your own
 

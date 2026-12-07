@@ -1,0 +1,111 @@
+---
+title: PyAI
+description: Learn how to use the PyAI speech-to-text (Hear) and text-to-speech (Speak) provider for the AI SDK.
+---
+
+# PyAI
+
+[PyAI (`pyai.com`)](https://pyai.com) is a Voice AI API platform providing **Hear** speech-to-text and **Speak** text-to-speech.
+
+The `@pyai/ai-sdk` community provider implements the AI SDK `SpeechModelV4` and `TranscriptionModelV4` interfaces against PyAI's REST endpoints (`POST /v1/audio/speech` and `POST /v1/audio/transcriptions`).
+
+Learn more in the [PyAI documentation](https://docs.pyai.com).
+
+## Setup
+
+Install the PyAI community provider alongside `ai`:
+
+<InstallPackages packages="@pyai/ai-sdk" />
+
+Create an API key in the [PyAI Console](https://console.pyai.com) with the `speak:synthesize` and `hear:transcribe` scopes, then set it as an environment variable:
+
+```bash
+PYAI_API_KEY=your-api-key
+```
+
+## Provider Instance
+
+Import the default `pyai` instance from `@pyai/ai-sdk`:
+
+```ts
+import { pyai } from '@pyai/ai-sdk';
+```
+
+For custom configuration, create a dedicated instance with `createPyAI`:
+
+```ts
+import { createPyAI } from '@pyai/ai-sdk';
+
+const pyai = createPyAI({
+  apiKey: process.env.PYAI_API_KEY,
+  baseURL: 'https://api.pyai.com/v1',
+});
+```
+
+Supported settings on `createPyAI`:
+
+- **apiKey** _string_
+
+  Bearer API key sent in the `Authorization` header. Defaults to `PYAI_API_KEY`.
+
+- **baseURL** _string_
+
+  Optional base URL prefix. Defaults to `https://api.pyai.com/v1`.
+
+- **headers** _Record&lt;string, string&gt;_
+
+  Optional custom HTTP headers included on every request.
+
+- **fetch** _typeof fetch_
+
+  Optional custom `fetch` implementation for proxies, middleware, or tests.
+
+## Speech Generation (PyAI Speak)
+
+```ts
+import { generateSpeech } from 'ai';
+import { pyai } from '@pyai/ai-sdk';
+
+const { audio } = await generateSpeech({
+  model: pyai.speech('pyai-speak'),
+  text: 'Welcome to PyAI.',
+  voice: 'stock_emma_en_gb',
+  outputFormat: 'mp3',
+  providerOptions: {
+    pyai: {
+      sampleRate: 24000,
+      emotion: 'happy',
+    },
+  },
+});
+```
+
+## Transcription (PyAI Hear)
+
+```ts
+import { readFile } from 'node:fs/promises';
+import { transcribe } from 'ai';
+import { pyai } from '@pyai/ai-sdk';
+
+const result = await transcribe({
+  model: pyai.transcription('pyai-hear'),
+  audio: await readFile('recording.wav'),
+  providerOptions: {
+    pyai: {
+      language: 'en',
+      smartFormat: true,
+      numerals: true,
+      redact: ['pii'],
+    },
+  },
+});
+
+console.log(result.text);
+```
+
+## Supported Models
+
+| Model | Type | Capabilities |
+| --- | --- | --- |
+| `pyai-speak` | Speech (`pyai.speech`) | Text-to-speech (`wav`, `mp3`, `opus`, `aac`, `flac`, `pcm`, `g711_ulaw`, `g711_alaw`), sample rate control, stock and cloned voices, named emotions |
+| `pyai-hear` | Transcription (`pyai.transcription`) | Speech-to-text across 29 languages with automatic detection, PII/PCI/PHI redaction, numerals, smart formatting, dictation, filler stripping, and custom vocabulary |
