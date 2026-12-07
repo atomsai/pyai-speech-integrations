@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6 — 2026-12-07
+
+- Identify AtomsAI, Inc. as the operator of PyAI in the package description.
+
 ## 0.1.5 — 2026-11-16
 
 - Add public source, issues and direct integration-guide metadata.

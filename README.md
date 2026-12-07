@@ -5,8 +5,8 @@ and voice agents you already build. Keep your LLM, tools, transport and turn pol
 
 | Your stack | Start here | Available today |
 |---|---|---|
-| LiveKit Agents, Python | [LiveKit plugin](livekit-plugins-pyai/) | `pip install livekit-plugins-pyai==0.1.3` |
-| Pipecat, Python | [Pipecat services](pipecat-pyai/) | `pip install pipecat-pyai==0.1.5` |
+| LiveKit Agents, Python | [LiveKit plugin](livekit-plugins-pyai/) | `pip install livekit-plugins-pyai==0.1.4` |
+| Pipecat, Python | [Pipecat services](pipecat-pyai/) | `pip install pipecat-pyai==0.1.6` |
 | AI SDK 7, Node.js (provider package) | [`@pyai/ai-sdk` community provider](pyai-ai-sdk/) | Native `SpeechModelV4` & `TranscriptionModelV4` provider source (pending npm publication) |
 | AI SDK 7, Node.js (example app) | [Speech and transcription example](ai-sdk/) | Direct PyAI API integration; offline contracts and live Speak → Hear round trip passed |
 
@@ -51,7 +51,7 @@ Get a key at [PyAI Console](https://console.pyai.com), select a voice, and follo
 the example for your framework. Keep API keys on the server. For complete
 managed speech-to-speech conversations, see [PyAI Omni](https://docs.pyai.com/guides/omni-overview).
 
-Maintained by PyAI, a product of SaaS Labs US, Inc. Contact: gaurav@pyai.com.
+Maintained by PyAI, operated by AtomsAI, Inc. Contact: gaurav@pyai.com.
 These are PyAI-maintained integrations; no upstream endorsement or native
 Vercel AI Gateway/Hugging Face provider approval is implied.
 

@@ -9,7 +9,7 @@ LLM, tools, and turn policy. Use
 managed speech-to-speech agent instead.
 
 ```bash
-pip install pipecat-pyai==0.1.5
+pip install pipecat-pyai==0.1.6
 ```
 
 Requires Python 3.11 or newer.
@@ -91,7 +91,7 @@ remain open.
 
 ## Maintainer and compatibility
 
-Maintained by PyAI, operated by SaaS Labs US, Inc. Source and issues:
+Maintained by PyAI, operated by AtomsAI, Inc. Source and issues:
 https://github.com/atomsai/pyai-speech-integrations
 
 A representative two-turn media → STT → LLM → TTS flow passed with
@@ -120,7 +120,7 @@ dependencies in an isolated environment:
 
 ```bash
 python3.12 -m venv .venv
-.venv/bin/pip install "pipecat-pyai==0.1.5" "pipecat-ai[webrtc,runner,openai]==1.14.0" "python-dotenv==1.1.1"
+.venv/bin/pip install "pipecat-pyai==0.1.6" "pipecat-ai[webrtc,runner,openai]==1.14.0" "python-dotenv==1.1.1"
 .venv/bin/python examples/bot.py -t webrtc --host 127.0.0.1
 ```
 

@@ -9,7 +9,7 @@ turn policy. Use [PyAI Omni](https://docs.pyai.com/guides/omni-overview) when
 you want one managed speech-to-speech agent instead.
 
 ```bash
-pip install livekit-plugins-pyai==0.1.3
+pip install livekit-plugins-pyai==0.1.4
 ```
 
 Requires Python 3.10 or newer.
@@ -95,7 +95,7 @@ Adds public repository and issue links to package metadata and packaged guide li
 
 ## Maintainer and compatibility
 
-Maintained by PyAI, operated by SaaS Labs US, Inc. Source and issues:
+Maintained by PyAI, operated by AtomsAI, Inc. Source and issues:
 https://github.com/atomsai/pyai-speech-integrations
 
 A representative two-turn media → STT → LLM → TTS flow passed with
