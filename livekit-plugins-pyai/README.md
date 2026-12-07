@@ -9,7 +9,7 @@ turn policy. Use [PyAI Omni](https://docs.pyai.com/guides/omni-overview) when
 you want one managed speech-to-speech agent instead.
 
 ```bash
-pip install livekit-plugins-pyai==0.1.3
+pip install livekit-plugins-pyai==0.1.4
 ```
 
 Requires Python 3.10 or newer.
