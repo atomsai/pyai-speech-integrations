@@ -7,7 +7,7 @@
   "homepage": "https://docs.pyai.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/atomsai/pyai-speech-integrations.git",
+    "url": "git+https://github.com/atomsai/pyai-speech-integrations.git",
     "directory": "pyai-ai-sdk"
   },
   "bugs": {
