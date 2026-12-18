@@ -26,7 +26,7 @@ to use the integrations below, or sign up directly from the demo.
 
 ## Reach people in their language
 
-Hear supports 29 recognition languages with automatic detection. Speak's live
+Hear supports 38 sync/async and 39 streaming recognition languages (including Russian) with automatic detection. Speak's live
 catalog contains 200 stock voices across 17 language groups (checked October 25,
 2026). Choose the voice that fits your audience and test your accents, audio
 conditions and terminology. See the [language table](https://docs.pyai.com/reference/language-support)
@@ -59,7 +59,7 @@ Vercel AI Gateway/Hugging Face provider approval is implied.
 
 The Python directories originate from the public Apache-2.0 PyPI source releases.
 Their archive URLs and verified SHA-256 hashes are in [SOURCE-PROVENANCE.json](SOURCE-PROVENANCE.json).
-LiveKit adapter 0.1.3 and Pipecat adapter 0.1.5 are published on PyPI with direct documentation, source and issue links. Pipecat 0.1.5 also closes owned TTS HTTP sessions during cleanup and includes a complete WebRTC example. Install the local source using the demo requirements when running these examples. Newer demo framework pins have separate non-audio startup checks; they do not inherit the earlier live audio qualification.
+LiveKit adapter 0.1.4 and Pipecat adapter 0.1.6 are the latest PyPI releases (with earlier 0.1.3 / 0.1.5 source provenance tracked in SOURCE-PROVENANCE.json); Pipecat 0.1.5+ closes owned TTS HTTP sessions during cleanup and includes a complete WebRTC example. Install the local source using the demo requirements when running these examples. Newer demo framework pins have separate non-audio startup checks; they do not inherit the earlier live audio qualification.
 Each package retains its license and release history. The AI SDK example is
 Apache-2.0 under the adjacent LICENSE file.
 
